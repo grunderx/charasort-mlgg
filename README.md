@@ -1,7 +1,7 @@
-# charasort-bluearchive
-A web based character sorter for Blue Archive Based on [charasort](https://github.com/execfera/charasort) by execfera. This project is a fork of [this one](https://github.com/simpelplant/charasort-bluearchive) by simpelplant that I made due to the site being outdated for a while at the time. I have improved some things like responsiveness for mobile devices and changed the overall site theme. 
+# Charasort Muv-Luv Girls Garden
+A web based character sorter for Muv-Luv Girls Garden Based on [charasort](https://github.com/execfera/charasort) by execfera.
 
-https://ba-sorter.grunderx.net/
+https://mlgg-sorter.grunderx.net/
 
 # charasort
 A web based character sorter. Allows users to run through a manual merge sort of their favorite
@@ -13,8 +13,8 @@ characters from a set.
  * Shareable links of sorter results.
  * Versioning of sorter data - you may want to add characters and resources over time. Versioning keeps shareable links valid even if the base character data is changed.
  
-The version in this repo is built for characters from the [Blue Archive](https://en.wikipedia.org/wiki/Touhou_Project](https://en.wikipedia.org/wiki/Blue_Archive))
-game series, but the sorter can be easily edited to create any custom sorter desired.
+The version in this repo is built for characters from the [Muv-Luv Girls Garden](https://en.wikipedia.org/wiki/Muv-Luv_Girls_Garden)
+game, but the sorter can be easily edited to create any custom sorter desired.
 
 ## Related Sorters
 Several others have created other sorters based on other concepts and series, see them [here](https://github.com/execfera/charasort/wiki)!
