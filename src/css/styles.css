@@ -1,20 +1,20 @@
 /* Default theme. Extra themes should be defined in /src/css/themes.css */
 :root {
-  --color-main-dark: #1A5276; 
-  --color-main-mid: #7FB3D5; 
-  --color-main-link: #2980B9; 
+  --color-main-dark: #2563EB;
+  --color-main-mid: #8E9CB2;
+  --color-main-link: #0095FF;
   --color-yellow: #F6E94B;
   --color-yellow-dark: #e5d840;
   --color-gold: #FACC2F;
-  --color-text: #2C3E50;
-  --color-selector-control-text: #2C3E50;
-  --color-bg: #D4E6F1;
-  --color-bg-light: #F0F4F8;
-  --color-bg-results: #E8F0F8;
-  --color-progress: #AED6F1; 
-  --color-hover-accent: #21618C; 
-  --color-link-hover: #5DADE2; 
-  --color-link-visited: #2874A6; 
+  --color-text: #3A3F45;
+  --color-selector-control-text: #4F555C;
+  --color-bg: #DCE3EC;
+  --color-bg-light: #EEF2F6;
+  --color-bg-results: #E8ECF1;
+  --color-progress: #99D4FF;
+  --color-hover-accent: #1D4ED8;
+  --color-link-hover: #38BDF8;
+  --color-link-visited: #5E7CE2;
   --color-checkbox: var(--color-main-dark);
 }
 

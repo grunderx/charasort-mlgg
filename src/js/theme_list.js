@@ -4,6 +4,5 @@
 // value: the value of data-theme
 const themes = {
   '1': { name: 'Blue (default)', value:'default' },
-  '2': { name: 'Green', value: 'green' },
-  '3': { name: 'Plana', value: 'plana' }
+  '2': { name: 'Dark', value: 'dark' }
 }
