@@ -688,7 +688,7 @@ function generateImage() {
   // Header
   const header = document.createElement('div');
   header.style.cssText = 'text-align:center;margin-bottom:16px;';
-  header.innerHTML = `<div style="font-size:1.3em;font-weight:bold;font-family:Space Grotesk,Arial,sans-serif;">Blue Archive Character Sorter</div>
+  header.innerHTML = `<div style="font-size:1.3em;font-weight:bold;font-family:Space Grotesk,Arial,sans-serif;">Muv-Luv Girls Garden Character Sorter</div>
     <div style="font-size:0.75em;margin-top:4px;">Time spent: ${msToReadableTime(timeTaken)}</div>`;
   container.appendChild(header);
 
